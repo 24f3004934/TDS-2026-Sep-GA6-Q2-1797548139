@@ -1,0 +1,5 @@
+import requests
+import json
+
+url = 'https://ds.study.iitm.ac.in/api/v1/courses/t/ds/assignments/ga6/chart'
+# Script to fetch and solve chart automatically
