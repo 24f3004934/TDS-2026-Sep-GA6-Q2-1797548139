@@ -1,1 +1,3 @@
-# TDS-2026-Sep-GA6-Q2-1797548139
+# The chart without a CSV
+
+Automated extraction script and submission files for IITM TDS GA6 Question 2.
